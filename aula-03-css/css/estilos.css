@@ -1,0 +1,119 @@
+/* css/estilos.css */
+/* Aula 02 — CSS Fundamentos */
+
+/* 1. box-sizing global — SEMPRE comece com isso */*, *::before, *::after {
+    box-sizing: border-box;margin: 0;
+    padding: 0;
+}
+
+/* 2. Estilos base do documento */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size:   16px;
+    line-height: 1.6;
+    color:       #2b9348;
+    background-color: hsla(71, 100%, 81%, 0.795);
+  }
+
+/* 3. Cabeçalho */
+header {
+    background-color: #2b9348;
+    color:            #eeef20(255, 255, 255);
+    text-align:       center;
+    padding:          40px 20px;
+}
+header h1 {
+    font-size:   2.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color:#eeef20;
+  }
+  header p {
+    font-size:   1.1rem;
+    opacity:     0.85;
+  }
+  /* 4. Navegação */
+  nav {
+    background: #eeef20;
+    display:    flex;
+    gap:        4px;
+    padding:    8px 16px;
+    margin-bottom: 16px;
+  }
+  
+  nav a {
+    color:           #2b9348;
+    border-color: #2b9348;
+    text-decoration: none;
+    padding:         8px 16px;
+    border-radius:   6px;
+    font-weight:     600;
+    transition:      background .2s;
+    margin: auto;
+  }
+  
+  nav a:hover {
+    background: #34db63;
+  }
+  /* 5. Conteúdo principal */
+  main {
+    max-width: 800px;
+    margin:    0 auto; /* centraliza */
+    padding:   40px 20px;
+  }
+  
+  section {
+    margin-bottom: 32px;
+  }
+  
+  h2 {
+    font-size:    1.4rem;
+    font-weight:  700;
+    color:        #2b9348;
+    border-left:  4px solid #3ecc66;
+    padding-left: 12px;
+    margin-bottom: 12px;
+  }
+  /* 6. Listas personalizadas */
+  ol {
+    list-style: none;
+    padding:    0;
+  }
+  
+  ol li {
+    
+    padding:       8px 0 8px 20px;
+    border-bottom: 1px solid #2b9348;
+    position:      relative;
+    font-size:     .95rem;
+    color:         #2b9348;
+  }
+  
+  ol li::before {
+   
+    color:    #2b9348;
+    position: absolute;
+    left:     0;
+    font-weight: 700;
+  }
+  /* 7. Links */
+  a {
+    color:           #2b9348;
+    text-decoration: none;
+    font-weight:     600;
+    transition:      color .2s ease;
+  }
+  
+  a:hover {
+    color:           #2b9348;
+    text-decoration: underline;
+  }
+  /* 8. Rodapé */
+  footer {
+    background:   #3d7435;
+    color:        rgba(255, 255, 255, 0.7);
+    text-align:   center;
+    padding:      24px 20px;
+    font-size:    .9rem;
+    margin-top:   40px;
+  }
